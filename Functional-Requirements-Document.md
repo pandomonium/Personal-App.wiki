@@ -15,6 +15,9 @@
 |11| A user should be able to add photos to profile | High | None |
 |12| A user should be able to Add descriptions to added photos | High | None |
 |13| A user should be able to edit photos | High | None |
-|14| A user should be able to add location data to photos | High 
-|10| A user should be be able to schedule pickup or delivery | Med ||
-|11| A moderator should verify photos uploaded | High |
+|14| A user should be able to add location data to photos | High | None |
+|10| A user should be be able to schedule pickup or delivery | Med | None |
+|11| A moderator should verify photos uploaded | High | None |
+|12| A user should be able to login | High | High || None |
+|13| A user should be able to register | High | None |
+|14| A user should be able to sign out | High | None |
