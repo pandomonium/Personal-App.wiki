@@ -2,6 +2,8 @@ Welcome to the Personal-App wiki!
 
 [Function Requirements Document](https://github.com/pandomonium/Personal-App/wiki/Functional-Requirements-Document)
 
+[Non Functional Requirements Document](https://github.com/pandomonium/Personal-App/wiki/Non-Functional-Requirements-Document)
+
 [Registration Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Registration-Use-Case.png)
 
 [Login Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Login-Use-Case.png)
