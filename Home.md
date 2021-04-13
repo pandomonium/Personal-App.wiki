@@ -2,3 +2,7 @@ Welcome to the Personal-App wiki!
 
 [Registration Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Registration-Use-Case.png)
 
+[Login Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Login-Use-Case.png)
+
+[Add Photo Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Add-Photo-Use-Case.png)
+
