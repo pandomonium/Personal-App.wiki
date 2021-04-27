@@ -10,5 +10,5 @@ Welcome to the Personal-App wiki!
 
 [Add Photo Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Add-Photo-Use-Case.png)
 
-[Edit Profile Sequence Diagram] (https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Edit-Photos-Use-Case-Seq.png)
+[Edit Profile Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Edit-Photos-Use-Case-Seq.png)
 
