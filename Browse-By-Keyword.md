@@ -1,1 +1,1 @@
-(Browse By Keyword Seq Diagram)[https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Browse-By-Keyword-Use-Case-Seq.png]
+[Browse By Keyword Seq Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Browse-By-Keyword-Use-Case-Seq.png)
