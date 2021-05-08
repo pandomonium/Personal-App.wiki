@@ -19,3 +19,5 @@ Welcome to the Personal-App wiki!
 [Enable Location Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Enable-Location-Use-Case.png)
 
 [View Global Map Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Global-Map-Use-Case.png)
+
+[View Support Portal Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Support-Use-Case.png)
