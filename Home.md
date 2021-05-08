@@ -15,3 +15,5 @@ Welcome to the Personal-App wiki!
 [Browse Photos Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Browse-By-Picture-Use-Case-Seq.png)
 
 [Edit Photos Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Edit-Photos-Use-Case-Seq.png)
+
+[View Global Map Sequence Diagram](https://raw.githubusercontent.com/pandomonium/Personal-App/main/Pics/Global-Map-Use-Case.png)
